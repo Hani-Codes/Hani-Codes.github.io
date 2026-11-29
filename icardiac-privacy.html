@@ -3,126 +3,257 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – iCardiac</title>
+<title>Privacy Policy · iCardiac</title>
+<meta name="description" content="iCardiac Privacy Policy — how we protect your data.">
 <style>
-  :root { --pink:#FF2D55; --ink:#1F2937; --muted:#6B7280; --line:#E5E7EB; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Noto Sans Arabic",sans-serif; color:var(--ink); background:#F8F9FA; line-height:1.65; }
-  header { background:linear-gradient(135deg,#FF5A7A,#FF2D55); color:#fff; padding:40px 20px 32px; text-align:center; }
-  header h1 { margin:0 0 6px; font-size:28px; }
-  header p { margin:0; opacity:.9; }
-  nav { text-align:center; margin:18px 0 0; }
-  nav a { color:#fff; background:rgba(255,255,255,.18); padding:6px 14px; border-radius:20px; text-decoration:none; margin:0 4px; font-weight:600; }
-  main { max-width:820px; margin:0 auto; padding:24px 18px 60px; }
-  section.lang { background:#fff; border:1px solid var(--line); border-radius:18px; padding:26px 24px; margin-bottom:28px; }
-  h2 { color:var(--pink); font-size:22px; margin-top:0; }
-  h3 { font-size:17px; margin:22px 0 6px; }
-  p, li { color:#374151; font-size:15px; }
-  ul { padding-inline-start:20px; }
-  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0; }
-  th, td { border:1px solid var(--line); padding:8px 10px; text-align:start; vertical-align:top; }
-  th { background:#FFF1F3; }
-  .note { background:#FFF7ED; border:1px solid #FED7AA; border-radius:12px; padding:12px 14px; }
-  [dir=rtl] { text-align:right; }
-  footer { text-align:center; color:var(--muted); font-size:13px; }
+  :root{
+    --brand:#FF2D55; --brand-2:#FF5A7A; --ink:#0F172A; --body:#334155; --muted:#64748B;
+    --line:#E2E8F0; --bg:#F8FAFC; --card:#FFFFFF; --soft:#FFF1F4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Noto Sans Arabic","Geeza Pro",sans-serif;
+       color:var(--body);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+
+  .hero{background:radial-gradient(1200px 400px at 80% -10%,rgba(255,255,255,.18),transparent 60%),
+        linear-gradient(135deg,#1A0B2E 0%,#3B0D2B 45%,#FF2D55 140%);color:#fff;padding:56px 20px 64px;text-align:center}
+  .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px;font-size:18px;
+         background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);padding:8px 16px;border-radius:999px}
+  .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 12px var(--brand-2)}
+  .hero h1{font-size:40px;line-height:1.15;margin:22px 0 10px;font-weight:800;letter-spacing:-.5px}
+  .hero p{margin:0 auto;max-width:640px;opacity:.85;font-size:16px}
+  .meta{margin-top:18px;font-size:13px;opacity:.75}
+  .switch{margin-top:24px;display:inline-flex;background:rgba(255,255,255,.12);border-radius:999px;padding:4px}
+  .switch a{color:#fff;padding:8px 18px;border-radius:999px;font-weight:700;font-size:14px}
+  .switch a:hover{text-decoration:none;background:rgba(255,255,255,.18)}
+
+  .wrap{max-width:900px;margin:-32px auto 0;padding:0 18px 64px}
+  .doc{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 40px rgba(15,23,42,.06);
+       padding:40px 44px;margin-bottom:28px}
+  @media(max-width:640px){.doc{padding:28px 22px}.hero h1{font-size:30px}}
+  .doc h2.title{margin:0 0 6px;color:var(--ink);font-size:26px;letter-spacing:-.3px}
+  .doc .sub{color:var(--muted);font-size:14px;margin:0 0 26px}
+
+  .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0 0 30px}
+  .pill{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--ink)}
+  .pill b{display:block;font-size:13px;color:var(--brand);margin-bottom:2px;text-transform:uppercase;letter-spacing:.4px}
+  [dir=rtl] .pill b{text-transform:none;letter-spacing:0}
+
+  .toc{border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:30px;font-size:14px}
+  .toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}
+  @media(max-width:640px){.toc ol{columns:1}}
+  .toc li{margin:3px 0}
+
+  section h3{color:var(--ink);font-size:18px;margin:30px 0 8px;padding-top:6px;border-top:1px solid var(--line)}
+  section h3:first-of-type{border-top:0}
+  p,li{font-size:15px} ul{padding-inline-start:22px} li{margin:4px 0}
+  .note{border-inline-start:4px solid var(--brand);background:var(--soft);padding:14px 18px;border-radius:10px;color:var(--ink);font-size:14.5px}
+  table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin:10px 0 4px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:10px 12px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}
+  tr:last-child td{border-bottom:0}
+  th{background:#F1F5F9;color:var(--ink);font-weight:700}
+  .contact{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+           background:linear-gradient(135deg,#1A0B2E,#3B0D2B);color:#fff;border-radius:16px;padding:20px 22px;margin-top:30px}
+  .contact a.btn{background:var(--brand);color:#fff;padding:10px 18px;border-radius:999px;font-weight:700}
+  .contact a.btn:hover{text-decoration:none;filter:brightness(1.08)}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:6px 0 30px}
+  [dir=rtl]{text-align:right}
 </style>
 </head>
 <body>
-<header>
-  <h1>iCardiac – Privacy Policy</h1>
-  <p>سياسة الخصوصية لتطبيق iCardiac (iOS)</p>
-  <nav><a href="#en">English</a><a href="#ar">العربية</a></nav>
+
+<header class="hero">
+  <span class="brand"><span class="dot"></span>iCardiac</span>
+  <h1>Privacy Policy<br><span style="font-size:.62em;opacity:.9">سياسة الخصوصية</span></h1>
+  <p>Your fitness data belongs to you. This policy explains clearly what we process, why, and the choices you have.</p>
+  <div class="meta">Effective date: November 29, 2026 · تاريخ السريان: 29 نوفمبر 2026</div>
+  <nav class="switch"><a href="#en">English</a><a href="#ar">العربية</a></nav>
 </header>
-<main>
 
-<section class="lang" id="en" dir="ltr">
-  <h2>Privacy Policy (English)</h2>
-  <p><strong>App:</strong> iCardiac: Pulse &amp; HRV Fitness (iOS, bundle ID <code>com.hani.apps.icardiac</code>)<br>
-     <strong>Developer:</strong> Hani Ahmed (individual developer)<br>
-     <strong>Last updated:</strong> November 29, 2026</p>
+<main class="wrap">
 
-  <p class="note">iCardiac is a general fitness and wellness app. It is <strong>not a medical device</strong> and does not diagnose, treat, cure or prevent any disease. Readings are estimates for fitness tracking only.</p>
+<!-- ============================ ENGLISH ============================ -->
+<article class="doc" id="en" dir="ltr" lang="en">
+  <h2 class="title">Privacy Policy</h2>
+  <p class="sub">Applies to the iCardiac app for iPhone and iPad, including its widgets.</p>
 
-  <h3>1. Data stored on your device only</h3>
-  <p>Your profile (gender, age, height, weight), fitness readings (pulse/BPM, HRV, energy and stress estimates), notes, reminders and plan progress are stored locally on your iPhone/iPad. We do not run our own servers and we do not receive or store this data. A copy of your latest reading is shared with the iCardiac widget on your own device (App Group) so the widget can display it.</p>
+  <div class="summary">
+    <div class="pill"><b>On-device</b>Your profile and readings are stored only on your device.</div>
+    <div class="pill"><b>No photos</b>The camera is used only during a check; nothing is recorded.</div>
+    <div class="pill"><b>Your choice</b>Tracking and AI data sharing happen only with your permission.</div>
+    <div class="pill"><b>No accounts</b>No sign-up, no name, no email required.</div>
+  </div>
 
-  <h3>2. Camera &amp; flashlight</h3>
-  <p>The camera and flashlight are used only while you measure, to detect color changes in your fingertip (photoplethysmography). Frames are analyzed in memory and immediately discarded. No photos or videos are captured, saved or transmitted.</p>
+  <div class="note">iCardiac is designed for general fitness and wellness. It is not a medical device and does not diagnose, treat, cure or prevent any condition. All readings are estimates intended for fitness tracking only.</div>
 
-  <h3>3. AI assistant (optional)</h3>
-  <ul>
-    <li>When supported, answers are generated by <strong>Apple's on-device model</strong> (Apple Intelligence). Nothing leaves your device.</li>
-    <li>On devices where that is unavailable, and <strong>only after you tap "Allow"</strong> in the in-app consent prompt, your message and fitness profile (age, gender, height, weight, latest pulse and HRV, and the meal/goal text you type) are sent to <strong>Google Gemini API</strong> to generate the reply. This data is not linked to your identity, is used only to produce the answer, and is processed under <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a>. You can use the app without the AI assistant.</li>
-  </ul>
+  <nav class="toc" aria-label="Contents"><strong>Contents</strong>
+    <ol>
+      <li><a href="#en-1">Information stored on your device</a></li>
+      <li><a href="#en-2">Camera and flashlight</a></li>
+      <li><a href="#en-3">AI coaching</a></li>
+      <li><a href="#en-4">Advertising</a></li>
+      <li><a href="#en-5">Subscriptions and payments</a></li>
+      <li><a href="#en-6">Notifications and widgets</a></li>
+      <li><a href="#en-7">Data summary</a></li>
+      <li><a href="#en-8">Your rights and choices</a></li>
+      <li><a href="#en-9">Data retention and security</a></li>
+      <li><a href="#en-10">Children</a></li>
+      <li><a href="#en-11">International users</a></li>
+      <li><a href="#en-12">Changes and contact</a></li>
+    </ol>
+  </nav>
 
-  <h3>4. Advertising (Google AdMob)</h3>
-  <p>Free users see ads served by Google AdMob. AdMob may collect your device's advertising identifier (IDFA, <strong>only if you allow tracking</strong> in Apple's App Tracking Transparency prompt), approximate location derived from IP address, and ad interaction/diagnostic data, to show and measure ads. In regions that require it (e.g. EEA/UK), you are asked for consent through Google's consent form, and you can change your choice anytime from <em>Settings → Privacy &amp; Ad Choices</em> in the app. You can also turn off tracking in iOS <em>Settings → Privacy &amp; Security → Tracking</em>. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>. iCardiac Pro subscribers see no ads.</p>
+  <section>
+    <h3 id="en-1">1. Information stored on your device</h3>
+    <p>The details you enter (gender, age, height, weight), your fitness readings (pulse, HRV, energy and stress estimates), notes, reminders and plan progress are stored locally on your device. We do not operate servers that receive or store this information, and we have no access to it.</p>
 
-  <h3>5. Subscriptions</h3>
-  <p>iCardiac Pro (weekly, monthly, yearly) is sold through Apple's App Store. Payment is processed by Apple; we never receive your payment details. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period, and can be managed or cancelled in your App Store account settings. "Restore Purchases" is available in the app.</p>
+    <h3 id="en-2">2. Camera and flashlight</h3>
+    <p>During a fitness check, the rear camera and flashlight detect subtle color changes in your fingertip. Frames are analyzed in real time in memory and discarded immediately. No photos or videos are captured, saved or transmitted.</p>
 
-  <h3>6. Notifications</h3>
-  <p>If you allow notifications, reminders you set are scheduled locally on your device. No push server is used.</p>
+    <h3 id="en-3">3. AI coaching</h3>
+    <ul>
+      <li>On supported devices, AI responses are generated entirely on your device using Apple Intelligence. Nothing is sent off your device.</li>
+      <li>On other devices, and only after you give explicit permission in the app, your message and fitness profile (age, gender, height, weight, latest pulse and HRV) are sent to Google's Gemini API solely to generate the response. This information is not linked to your identity and is processed under <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google's Gemini API Terms</a>.</li>
+      <li>The AI coach is optional; all other features work without it.</li>
+    </ul>
 
-  <h3>7. Data we collect – summary</h3>
-  <table>
-    <tr><th>Data</th><th>Who</th><th>Purpose</th><th>Linked to you</th></tr>
-    <tr><td>Advertising identifier (IDFA, if allowed)</td><td>Google AdMob</td><td>Third-party advertising</td><td>No</td></tr>
-    <tr><td>Coarse location (from IP), ad interactions, diagnostics</td><td>Google AdMob</td><td>Advertising, analytics</td><td>No</td></tr>
-    <tr><td>AI message + fitness profile (only after consent)</td><td>Google Gemini API</td><td>App functionality (AI replies)</td><td>No</td></tr>
-    <tr><td>Profile, readings, notes</td><td>Your device only</td><td>App functionality</td><td>Not collected</td></tr>
-  </table>
+    <h3 id="en-4">4. Advertising</h3>
+    <p>The free version displays ads provided by Google AdMob. To deliver and measure ads, AdMob may process your device's advertising identifier (only if you allow tracking through Apple's App Tracking Transparency prompt), approximate location derived from your IP address, and ad interaction and diagnostic data. Where required by law (for example in the EEA, UK and Switzerland), we request your consent through Google's certified consent platform; you can change your choice at any time in the app under <em>Settings › Privacy &amp; Ad Choices</em>, and you can disable tracking in iOS <em>Settings › Privacy &amp; Security › Tracking</em>. Learn more in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>. iCardiac Pro subscribers do not see ads.</p>
 
-  <h3>8. Your choices &amp; deleting data</h3>
-  <p>You can edit your profile in <em>My Profile</em>, delete readings in the app, withdraw AI consent by not using the assistant, and change ad tracking/consent at any time. Deleting the app permanently removes all locally stored data. Because we do not hold your data on servers, there is nothing for us to delete remotely.</p>
+    <h3 id="en-5">5. Subscriptions and payments</h3>
+    <p>iCardiac Pro is offered as an auto-renewable subscription through Apple's App Store. Payments are processed entirely by Apple; we never receive your payment details. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period and can be managed in your App Store account settings.</p>
 
-  <h3>9. Children</h3>
-  <p>iCardiac is intended for users aged 13 and over. We do not knowingly collect personal information from children under 13.</p>
+    <h3 id="en-6">6. Notifications and widgets</h3>
+    <p>Reminders you enable are scheduled locally on your device. Home and Lock Screen widgets display your latest reading from data shared securely between the app and its widget on the same device.</p>
 
-  <h3>10. Changes &amp; contact</h3>
-  <p>We may update this policy; the date above shows the latest version. Questions: <a href="mailto:support.apps24@icloud.com">support.apps24@icloud.com</a></p>
-</section>
+    <h3 id="en-7">7. Data summary</h3>
+    <table>
+      <tr><th>Data</th><th>Processed by</th><th>Purpose</th><th>Linked to you</th></tr>
+      <tr><td>Advertising identifier (only with your permission)</td><td>Google AdMob</td><td>Advertising</td><td>No</td></tr>
+      <tr><td>Approximate location (from IP), ad interactions, diagnostics</td><td>Google AdMob</td><td>Advertising &amp; measurement</td><td>No</td></tr>
+      <tr><td>AI message and fitness profile (only with your permission)</td><td>Google Gemini API</td><td>AI responses</td><td>No</td></tr>
+      <tr><td>Profile, readings, notes, reminders</td><td>Your device only</td><td>App features</td><td>Not collected</td></tr>
+    </table>
+    <p>We do not sell your personal information.</p>
 
-<section class="lang" id="ar" dir="rtl" lang="ar">
-  <h2>سياسة الخصوصية (العربية)</h2>
-  <p><strong>التطبيق:</strong> iCardiac: نبض ولياقة HRV (نظام iOS، المعرّف <code>com.hani.apps.icardiac</code>)<br>
-     <strong>المطوّر:</strong> هاني أحمد (مطوّر فردي)<br>
-     <strong>آخر تحديث:</strong> 29 نوفمبر 2026</p>
+    <h3 id="en-8">8. Your rights and choices</h3>
+    <ul>
+      <li>Edit your profile at any time in <em>My Profile</em> and delete individual readings in the app.</li>
+      <li>Allow or deny tracking, change ad consent, and decline AI data sharing at any time.</li>
+      <li>Deleting the app permanently removes all data stored on your device.</li>
+      <li>Depending on where you live (including the EEA, UK and US states such as California), you may have rights to access, delete or object to processing. Because we do not store your data on our servers, these requests concern the third parties listed above, and we will help you exercise them.</li>
+    </ul>
 
-  <p class="note">iCardiac تطبيق للياقة البدنية والعافية العامة، و<strong>ليس جهازاً طبياً</strong>، ولا يقوم بتشخيص أي مرض أو علاجه أو الوقاية منه. القراءات تقديرية لأغراض متابعة اللياقة فقط.</p>
+    <h3 id="en-9">9. Data retention and security</h3>
+    <p>On-device data remains until you delete it or remove the app. Data shared with third parties is handled according to their respective policies. Information exchanged with these services is encrypted in transit.</p>
 
-  <h3>١. بيانات محفوظة على جهازك فقط</h3>
-  <p>ملفك الشخصي (الجنس، العمر، الطول، الوزن)، وقراءات اللياقة (النبض، مؤشر HRV، تقديرات الطاقة والتوتر)، والملاحظات والتذكيرات وتقدّم الخطة، كلها محفوظة محلياً على جهازك. لا نملك خوادم خاصة ولا نستقبل هذه البيانات أو نخزنها. تُشارَك نسخة من آخر قراءة مع ويدجت iCardiac على جهازك نفسه فقط لعرضها.</p>
+    <h3 id="en-10">10. Children</h3>
+    <p>iCardiac is intended for users aged 13 and older. We do not knowingly collect personal information from children under 13. If you believe a child has provided information, please contact us.</p>
 
-  <h3>٢. الكاميرا والفلاش</h3>
-  <p>تُستخدم الكاميرا والفلاش أثناء القياس فقط لرصد تغيّر اللون في طرف الإصبع. تُحلَّل الإطارات في الذاكرة وتُحذف فوراً، ولا يتم التقاط أو حفظ أو إرسال أي صور أو فيديو.</p>
+    <h3 id="en-11">11. International users</h3>
+    <p>Our service providers may process information in countries other than your own, with safeguards required by applicable law.</p>
 
-  <h3>٣. المساعد الذكي (اختياري)</h3>
-  <ul>
-    <li>في الأجهزة المدعومة، تُولَّد الإجابات بواسطة <strong>نموذج آبل على الجهاز</strong> (Apple Intelligence) ولا يخرج شيء من جهازك.</li>
-    <li>في الأجهزة غير المدعومة، و<strong>فقط بعد ضغطك على «السماح»</strong> في نافذة الموافقة داخل التطبيق، تُرسَل رسالتك وملف لياقتك (العمر، الجنس، الطول، الوزن، آخر نبض وHRV، ونص الوجبة أو الهدف) إلى <strong>Google Gemini API</strong> لتوليد الرد. لا تُربط هذه البيانات بهويتك ولا تُستخدم لغير ذلك. يمكنك استخدام التطبيق دون المساعد الذكي.</li>
-  </ul>
+    <h3 id="en-12">12. Changes and contact</h3>
+    <p>We may update this policy from time to time. The effective date above reflects the latest version, and material changes will be highlighted in the app.</p>
+    <div class="contact">
+      <div><strong>Questions about privacy?</strong><br><span style="opacity:.8">We usually respond within 48 hours.</span></div>
+      <a class="btn" href="mailto:support.apps24@icloud.com?subject=iCardiac%20Privacy">support.apps24@icloud.com</a>
+    </div>
+  </section>
+</article>
 
-  <h3>٤. الإعلانات (Google AdMob)</h3>
-  <p>يرى مستخدمو النسخة المجانية إعلانات من Google AdMob، وقد تجمع معرّف الإعلانات (IDFA) <strong>فقط إذا سمحت بالتتبع</strong> في نافذة آبل، والموقع التقريبي من عنوان IP، وبيانات التفاعل مع الإعلانات لعرضها وقياسها. في المناطق التي تتطلب ذلك (مثل أوروبا وبريطانيا) يُطلب منك الموافقة، ويمكنك تغييرها من <em>الإعدادات ← خيارات الخصوصية والإعلانات</em> داخل التطبيق، أو إيقاف التتبع من إعدادات iOS. مشتركو iCardiac Pro لا يرون إعلانات.</p>
+<!-- ============================ ARABIC ============================ -->
+<article class="doc" id="ar" dir="rtl" lang="ar">
+  <h2 class="title">سياسة الخصوصية</h2>
+  <p class="sub">تنطبق على تطبيق iCardiac لأجهزة آيفون وآيباد، بما في ذلك الويدجت.</p>
 
-  <h3>٥. الاشتراكات</h3>
-  <p>اشتراك iCardiac Pro (أسبوعي، شهري، سنوي) يُباع عبر App Store وتعالج آبل الدفع، ولا نستلم بيانات الدفع أبداً. يتجدد الاشتراك تلقائياً ما لم يُلغَ قبل 24 ساعة على الأقل من نهاية الفترة، ويمكن إدارته وإلغاؤه من إعدادات حساب App Store. خيار «استعادة المشتريات» متاح داخل التطبيق.</p>
+  <div class="summary">
+    <div class="pill"><b>على جهازك</b>ملفك وقراءاتك محفوظة على جهازك فقط.</div>
+    <div class="pill"><b>بدون صور</b>الكاميرا تعمل أثناء القياس فقط ولا يُسجَّل شيء.</div>
+    <div class="pill"><b>بقرارك</b>لا تتبّع ولا مشاركة مع الذكاء الاصطناعي إلا بإذنك.</div>
+    <div class="pill"><b>بدون حساب</b>لا تسجيل، ولا اسم، ولا بريد إلكتروني.</div>
+  </div>
 
-  <h3>٦. الإشعارات</h3>
-  <p>عند السماح بالإشعارات، تُجدول التذكيرات محلياً على جهازك دون أي خادم.</p>
+  <div class="note">iCardiac مصمَّم للياقة والعافية العامة، وليس جهازاً طبياً، ولا يشخّص أي حالة أو يعالجها أو يقي منها. جميع القراءات تقديرية لأغراض متابعة اللياقة فقط.</div>
 
-  <h3>٧. خياراتك وحذف البيانات</h3>
-  <p>يمكنك تعديل ملفك من «ملفي الشخصي»، وحذف القراءات من التطبيق، وتغيير خيارات التتبع والموافقة في أي وقت. حذف التطبيق يزيل جميع البيانات المحفوظة نهائياً، ولا نحتفظ بأي نسخة على خوادم.</p>
+  <nav class="toc" aria-label="المحتويات"><strong>المحتويات</strong>
+    <ol>
+      <li><a href="#ar-1">البيانات المحفوظة على جهازك</a></li>
+      <li><a href="#ar-2">الكاميرا والفلاش</a></li>
+      <li><a href="#ar-3">المدرب الذكي</a></li>
+      <li><a href="#ar-4">الإعلانات</a></li>
+      <li><a href="#ar-5">الاشتراكات والمدفوعات</a></li>
+      <li><a href="#ar-6">الإشعارات والويدجت</a></li>
+      <li><a href="#ar-7">ملخص البيانات</a></li>
+      <li><a href="#ar-8">حقوقك وخياراتك</a></li>
+      <li><a href="#ar-9">الاحتفاظ بالبيانات وأمانها</a></li>
+      <li><a href="#ar-10">الأطفال</a></li>
+      <li><a href="#ar-11">المستخدمون الدوليون</a></li>
+      <li><a href="#ar-12">التحديثات والتواصل</a></li>
+    </ol>
+  </nav>
 
-  <h3>٨. الأطفال</h3>
-  <p>التطبيق مخصص لمن هم في سن 13 عاماً فأكثر، ولا نجمع عن قصد أي بيانات من الأطفال دون 13 عاماً.</p>
+  <section>
+    <h3 id="ar-1">١. البيانات المحفوظة على جهازك</h3>
+    <p>البيانات التي تُدخلها (الجنس، العمر، الطول، الوزن)، وقراءات اللياقة (النبض، مؤشر HRV، تقديرات الطاقة والتوتر)، والملاحظات والتذكيرات وتقدّم خطتك، كلها محفوظة محلياً على جهازك. لا نشغّل خوادم تستقبل هذه البيانات أو تخزّنها، ولا نملك أي وصول إليها.</p>
 
-  <h3>٩. التغييرات والتواصل</h3>
-  <p>قد نحدّث هذه السياسة ويظهر تاريخ آخر تحديث أعلاه. للتواصل: <a href="mailto:support.apps24@icloud.com">support.apps24@icloud.com</a></p>
-</section>
+    <h3 id="ar-2">٢. الكاميرا والفلاش</h3>
+    <p>أثناء القياس، ترصد الكاميرا الخلفية والفلاش تغيّرات اللون الدقيقة في طرف إصبعك. تُحلَّل الإطارات لحظياً في الذاكرة وتُحذف فوراً، ولا يتم التقاط أي صور أو فيديو أو حفظها أو إرسالها.</p>
 
-<footer>© 2026 iCardiac · com.hani.apps.icardiac</footer>
+    <h3 id="ar-3">٣. المدرب الذكي</h3>
+    <ul>
+      <li>في الأجهزة المدعومة، تُولَّد الإجابات بالكامل على جهازك عبر Apple Intelligence، ولا يخرج شيء من جهازك.</li>
+      <li>في الأجهزة الأخرى، وبعد موافقتك الصريحة داخل التطبيق فقط، تُرسَل رسالتك وملف لياقتك (العمر، الجنس، الطول، الوزن، آخر نبض وHRV) إلى خدمة Google Gemini لغرض توليد الإجابة فقط، دون ربطها بهويتك، ووفق <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">شروط خدمة Gemini</a>.</li>
+      <li>المدرب الذكي اختياري، وجميع المزايا الأخرى تعمل بدونه.</li>
+    </ul>
+
+    <h3 id="ar-4">٤. الإعلانات</h3>
+    <p>تعرض النسخة المجانية إعلانات من Google AdMob. لعرض الإعلانات وقياسها، قد تعالج AdMob معرّف الإعلانات في جهازك (فقط إذا سمحت بالتتبع عبر نافذة آبل)، والموقع التقريبي المستنتج من عنوان IP، وبيانات التفاعل مع الإعلانات وبيانات التشخيص. وحيث يشترط القانون ذلك (مثل الاتحاد الأوروبي والمملكة المتحدة وسويسرا) نطلب موافقتك عبر منصة الموافقة المعتمدة من Google، ويمكنك تغيير اختيارك في أي وقت من <em>الإعدادات ← خيارات الخصوصية والإعلانات</em> داخل التطبيق، أو إيقاف التتبع من إعدادات iOS. مشتركو iCardiac Pro لا تظهر لهم إعلانات.</p>
+
+    <h3 id="ar-5">٥. الاشتراكات والمدفوعات</h3>
+    <p>يُقدَّم iCardiac Pro كاشتراك متجدد تلقائياً عبر App Store، وتتولى آبل معالجة الدفع بالكامل، ولا نستلم بيانات الدفع إطلاقاً. يتجدد الاشتراك تلقائياً ما لم يُلغَ قبل 24 ساعة على الأقل من نهاية الفترة الحالية، ويمكن إدارته من إعدادات حساب App Store.</p>
+
+    <h3 id="ar-6">٦. الإشعارات والويدجت</h3>
+    <p>تُجدوَل التذكيرات التي تفعّلها محلياً على جهازك. ويعرض الويدجت آخر قراءة لك من بيانات مشتركة بشكل آمن بين التطبيق والويدجت على الجهاز نفسه.</p>
+
+    <h3 id="ar-7">٧. ملخص البيانات</h3>
+    <table>
+      <tr><th>البيانات</th><th>الجهة</th><th>الغرض</th><th>مرتبطة بهويتك</th></tr>
+      <tr><td>معرّف الإعلانات (بإذنك فقط)</td><td>Google AdMob</td><td>الإعلانات</td><td>لا</td></tr>
+      <tr><td>الموقع التقريبي (من IP)، التفاعل مع الإعلانات، التشخيص</td><td>Google AdMob</td><td>الإعلانات والقياس</td><td>لا</td></tr>
+      <tr><td>رسالة المدرب وملف اللياقة (بإذنك فقط)</td><td>Google Gemini</td><td>إجابات الذكاء الاصطناعي</td><td>لا</td></tr>
+      <tr><td>الملف والقراءات والملاحظات والتذكيرات</td><td>جهازك فقط</td><td>مزايا التطبيق</td><td>لا تُجمع</td></tr>
+    </table>
+    <p>لا نبيع بياناتك الشخصية.</p>
+
+    <h3 id="ar-8">٨. حقوقك وخياراتك</h3>
+    <ul>
+      <li>عدّل ملفك في أي وقت من «ملفي الشخصي»، واحذف أي قراءة من داخل التطبيق.</li>
+      <li>اسمح بالتتبع أو ارفضه، وغيّر موافقة الإعلانات، وارفض مشاركة البيانات مع الذكاء الاصطناعي في أي وقت.</li>
+      <li>حذف التطبيق يزيل جميع البيانات المحفوظة على جهازك نهائياً.</li>
+      <li>حسب مكان إقامتك قد تكون لك حقوق في الوصول إلى بياناتك أو حذفها أو الاعتراض على معالجتها. ولأننا لا نخزّن بياناتك على خوادمنا، تتعلق هذه الطلبات بالجهات المذكورة أعلاه، ونحن مستعدون لمساعدتك في ممارستها.</li>
+    </ul>
+
+    <h3 id="ar-9">٩. الاحتفاظ بالبيانات وأمانها</h3>
+    <p>تبقى البيانات على جهازك حتى تحذفها أو تحذف التطبيق. وتُعالَج البيانات المشتركة مع الجهات الخارجية وفق سياساتها، وتُشفَّر أثناء النقل.</p>
+
+    <h3 id="ar-10">١٠. الأطفال</h3>
+    <p>التطبيق مخصص لمن هم في سن 13 عاماً فأكثر، ولا نجمع عن قصد أي بيانات من الأطفال دون هذا السن. إن اعتقدت أن طفلاً قدّم بيانات، يُرجى التواصل معنا.</p>
+
+    <h3 id="ar-11">١١. المستخدمون الدوليون</h3>
+    <p>قد يعالج مزوّدو الخدمة البيانات في دول غير دولتك، مع الضمانات التي يفرضها القانون المعمول به.</p>
+
+    <h3 id="ar-12">١٢. التحديثات والتواصل</h3>
+    <p>قد نحدّث هذه السياسة من وقت لآخر، ويعكس تاريخ السريان أعلاه أحدث نسخة، وسننبّه داخل التطبيق إلى أي تغيير جوهري.</p>
+    <div class="contact">
+      <div><strong>لديك سؤال عن الخصوصية؟</strong><br><span style="opacity:.8">نرد عادة خلال 48 ساعة.</span></div>
+      <a class="btn" href="mailto:support.apps24@icloud.com?subject=iCardiac%20Privacy">support.apps24@icloud.com</a>
+    </div>
+  </section>
+</article>
+
+<footer>© 2026 iCardiac. All rights reserved. · جميع الحقوق محفوظة.</footer>
 </main>
 </body>
 </html>
