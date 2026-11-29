@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dog Walk Tracker – Support | الدعم</title>
+<style>
+  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f8fafc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Tahoma,sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  header { background:linear-gradient(135deg,#00c6ff,#0062f5); color:#fff; padding:40px 20px 32px; text-align:center; }
+  header h1 { margin:0 0 6px; font-size:28px; }
+  header p { margin:0; opacity:.9; }
+  .switch { margin-top:18px; display:inline-flex; background:rgba(255,255,255,.2); border-radius:999px; padding:4px; }
+  .switch button { border:0; background:transparent; color:#fff; font-size:15px; font-weight:600; padding:8px 18px; border-radius:999px; cursor:pointer; }
+  .switch button.on { background:#fff; color:#0062f5; }
+  main { max-width:780px; margin:0 auto; padding:28px 20px 60px; }
+  section { display:none; } section.on { display:block; }
+  .contact { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px; text-align:center; margin-bottom:26px; }
+  .contact a.btn { display:inline-block; margin-top:10px; background:linear-gradient(90deg,#ffb300,#ff6f00); color:#fff; text-decoration:none; font-weight:700; padding:12px 24px; border-radius:999px; }
+  details { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:10px 0; }
+  summary { font-weight:600; cursor:pointer; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  a { color:#0062f5; }
+  footer { text-align:center; color:#94a3b8; font-size:13px; padding:20px; }
+  [dir=rtl] { text-align:right; } [dir=rtl] .contact { text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dog Walk Tracker</h1>
+  <p>Support · الدعم الفني</p>
+  <div class="switch"><button id="b-en" class="on" onclick="show('en')">English</button><button id="b-ar" onclick="show('ar')">العربية</button></div>
+</header>
+<main>
+<section id="en" class="on" dir="ltr" lang="en">
+  <div class="contact">
+    <strong>Need help or have a suggestion?</strong><br>
+    We usually reply within 1–2 business days.<br>
+    <a class="btn" href="mailto:support.apps24@icloud.com?subject=Dog%20Walk%20Tracker%20Support">support.apps24@icloud.com</a>
+  </div>
+  <h2>Frequently asked questions</h2>
+  <details><summary>The app isn't recording my route or distance.</summary><p>Go to iPhone Settings › Dog Walk Tracker › Location and choose "While Using the App". Also make sure Location Services are on, and keep the app open during the walk.</p></details>
+  <details><summary>How do I get back to where I started?</summary><p>During a walk, tap "Save Spot" to lock your starting point. Tap "Guide Me Back" anytime to open Apple Maps walking directions to that spot.</p></details>
+  <details><summary>How do I add another dog?</summary><p>Open the Profile tab and tap "Add Another Dog". Multiple dog profiles are part of Premium.</p></details>
+  <details><summary>How do I restore my Premium subscription?</summary><p>Open Settings in the app and tap "Restore Purchases". Make sure you're signed in with the same Apple ID you used to subscribe.</p></details>
+  <details><summary>How do I cancel my subscription?</summary><p>Open iPhone Settings › your name › Subscriptions › Dog Walk Tracker, or tap "Manage Subscription" in the app's Settings. Cancel at least 24 hours before renewal to avoid being charged for the next period.</p></details>
+  <details><summary>Why do I see ads?</summary><p>Ads keep the free version available. Premium removes all ads. You control ad tracking in iPhone Settings › Privacy & Security › Tracking.</p></details>
+  <details><summary>Where is my data stored?</summary><p>All dog profiles, walks and photos are stored only on your device. See our <a href="dogwalk-privacy.html">Privacy Policy</a>.</p></details>
+  <details><summary>Is this a medical or veterinary app?</summary><p>No. Dog Walk Tracker records walking activity only. Steps and walk energy are estimates for personal reference.</p></details>
+</section>
+
+<section id="ar" dir="rtl" lang="ar">
+  <div class="contact">
+    <strong>تحتاج مساعدة أو لديك اقتراح؟</strong><br>
+    نرد عادةً خلال يوم إلى يومي عمل.<br>
+    <a class="btn" href="mailto:support.apps24@icloud.com?subject=Dog%20Walk%20Tracker%20Support">support.apps24@icloud.com</a>
+  </div>
+  <h2>الأسئلة الشائعة</h2>
+  <details><summary>التطبيق لا يسجّل المسار أو المسافة.</summary><p>افتح إعدادات الآيفون › Dog Walk Tracker › الموقع واختر "أثناء استخدام التطبيق". تأكد أيضاً من تفعيل خدمات الموقع، وأبقِ التطبيق مفتوحاً أثناء الجولة.</p></details>
+  <details><summary>كيف أعود إلى نقطة البداية؟</summary><p>أثناء الجولة اضغط "حفظ الموقع" لتثبيت نقطة البداية، ثم اضغط "خذني لموقعي" في أي وقت لفتح اتجاهات المشي في خرائط آبل.</p></details>
+  <details><summary>كيف أضيف كلباً آخر؟</summary><p>افتح تبويب الملف واضغط "إضافة كلب آخر". تعدد ملفات الكلاب من ميزات البريميوم.</p></details>
+  <details><summary>كيف أستعيد اشتراك البريميوم؟</summary><p>افتح الإعدادات داخل التطبيق واضغط "استعادة المشتريات"، مع التأكد من تسجيل الدخول بنفس Apple ID الذي اشتركت به.</p></details>
+  <details><summary>كيف ألغي الاشتراك؟</summary><p>من إعدادات الآيفون › اسمك › الاشتراكات › Dog Walk Tracker، أو من "إدارة الاشتراك" في إعدادات التطبيق. ألغِ قبل 24 ساعة على الأقل من موعد التجديد لتجنّب الخصم للفترة التالية.</p></details>
+  <details><summary>لماذا تظهر الإعلانات؟</summary><p>الإعلانات تُبقي النسخة المجانية متاحة، والبريميوم يزيلها بالكامل. يمكنك التحكم بتتبّع الإعلانات من إعدادات الآيفون › الخصوصية والأمن › التتبّع.</p></details>
+  <details><summary>أين تُحفظ بياناتي؟</summary><p>جميع ملفات الكلاب والجولات والصور محفوظة على جهازك فقط. راجع <a href="dogwalk-privacy.html#ar">سياسة الخصوصية</a>.</p></details>
+  <details><summary>هل هذا تطبيق طبي أو بيطري؟</summary><p>لا. يسجّل التطبيق نشاط المشي فقط، والخطوات وطاقة المشي قيم تقديرية للاستخدام الشخصي.</p></details>
+</section>
+</main>
+<footer>© 2026 Dog Walk Tracker · <a href="dogwalk-privacy.html">Privacy Policy / سياسة الخصوصية</a></footer>
+<script>
+function show(l){for(const x of ['en','ar']){document.getElementById(x).classList.toggle('on',x===l);document.getElementById('b-'+x).classList.toggle('on',x===l);}document.documentElement.lang=l;}
+if((navigator.language||'').startsWith('ar')||location.hash==='#ar')show('ar');
+</script>
+</body>
+</html>
